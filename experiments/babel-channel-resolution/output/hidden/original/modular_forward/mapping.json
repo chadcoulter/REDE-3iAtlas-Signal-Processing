@@ -1,0 +1,18 @@
+{
+  "representation": "hidden",
+  "orientation": "original",
+  "algorithm": "modular",
+  "direction": "forward",
+  "parameters": "scaled-v1",
+  "source_position": "i",
+  "bit_reversal": false,
+  "width": 184,
+  "block_width": 184,
+  "source_cells": 1800,
+  "sha256": [
+    "4b7cfb78197c5fdf9067282f198d656c72b4d121a0adcdd85e5eaeac8695044c",
+    "0f234e3a0f88b02c1485f1724eba6139be9d11a1d4098d715cffd2675c648a75",
+    "18d23de198c69e809313a6458e808c7425af413a53e8c83c943266064d0cf52c",
+    "043d9b80f545c053c6208222f79942c14bb59f7e30fb99d6b06450f7933e4825"
+  ]
+}

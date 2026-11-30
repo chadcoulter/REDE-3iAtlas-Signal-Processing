@@ -1,0 +1,18 @@
+{
+  "representation": "remainder",
+  "orientation": "inverted",
+  "algorithm": "modular",
+  "direction": "forward",
+  "parameters": "scaled-v1",
+  "source_position": "i",
+  "bit_reversal": true,
+  "width": 5,
+  "block_width": 120,
+  "source_cells": 1800,
+  "sha256": [
+    "64da36fb62e48e12bb7ea1685054528a299697cfc7a769aa4a2b814bbba1ee00",
+    "5585a6fb1a5d5394af807ea435a6094406988086215eed801621bcc7c39cd197",
+    "39c194646a187e326102989d15d2ddafb48392b5cf216213050579721cc7b03b",
+    "3030a2da5555a6396988d0f0efac46bd9c939f229b044d2d9bbe2ec1583cfa0b"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "representation": "remainder",
+  "orientation": "original",
+  "algorithm": "raw",
+  "direction": "identity",
+  "parameters": "scaled-v1",
+  "source_position": "i",
+  "bit_reversal": false,
+  "width": 5,
+  "block_width": 120,
+  "source_cells": 1800,
+  "sha256": [
+    "9a78981c3fc76d8542c5e6341f3e19c6be66499e293d8768552a6fa34e093457",
+    "22d9122f8d554a90e903717ce497c117f776843f9d5aa5a124380cba896477f1",
+    "eb38d9f9358327535b1382c16e84b23bf49e66b41b5533e826b7450521a43b91",
+    "db905562d2b7f5bbacc1add1a1fe0670ec5e3a988145da64c278c2bcddec2f4e"
+  ]
+}

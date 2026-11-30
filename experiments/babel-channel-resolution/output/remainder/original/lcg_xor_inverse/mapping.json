@@ -1,0 +1,18 @@
+{
+  "representation": "remainder",
+  "orientation": "original",
+  "algorithm": "lcg_xor",
+  "direction": "inverse",
+  "parameters": "scaled-v1",
+  "source_position": "i",
+  "bit_reversal": false,
+  "width": 5,
+  "block_width": 120,
+  "source_cells": 1800,
+  "sha256": [
+    "29925225dd5d56a6f534f87da1ae55da67de3c74579490f1c1142849bdc25870",
+    "9b9b9f309b2291aeeb06327309291e30770cefc06fa1865d3ade7f307d9d57be",
+    "7a80f8b6e8c80daf09bb3c38d70f44390d1558fbc6895645e6beecfd37c061a4",
+    "e478a65a7d6e030809b44127e2a525a5e1ca84f2665f68e279da7b92d2a738bf"
+  ]
+}

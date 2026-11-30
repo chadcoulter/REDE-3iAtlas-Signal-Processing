@@ -1,0 +1,18 @@
+{
+  "representation": "raw",
+  "orientation": "original",
+  "algorithm": "modular",
+  "direction": "inverse",
+  "parameters": "scaled-v1",
+  "source_position": "i",
+  "bit_reversal": false,
+  "width": 5,
+  "block_width": 120,
+  "source_cells": 1800,
+  "sha256": [
+    "fc0a5761544449b7d4654a9195dd68fd97741c816e72e5cc49250d9f9f642c0e",
+    "4810707fe1c0c485bdd6aab2676e679af1291420c86a8b62583b9b400d9b4ca4",
+    "0c25bd2eddc4fc9e22d4d16b3988745a457bc9e26aacc5eb1934140a08f1e851",
+    "11552af2b8ee540eef25ce65bf657d1e24af30809ab4476a97c8013798901ab2"
+  ]
+}

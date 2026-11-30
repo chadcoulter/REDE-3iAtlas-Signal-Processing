@@ -1,0 +1,18 @@
+{
+  "representation": "outer_class",
+  "orientation": "backwards",
+  "algorithm": "lcg_xor",
+  "direction": "forward",
+  "parameters": "scaled-v1",
+  "source_position": "1799-i",
+  "bit_reversal": false,
+  "width": 5,
+  "block_width": 120,
+  "source_cells": 1800,
+  "sha256": [
+    "ca3fc89de71cd8ba5afcf4d6095569aae32eb339f98750097e2a4663b4ceb77a",
+    "54a0616cdfd0bba7b7f4c70a66c33457bac219d18f493488a0e7e4197b3ab07d",
+    "8da3f75e8e876b33277f0d82d2f7114797ecc7b25de32b05b161891efcd62a04",
+    "31692cbd26c203ee04bfedc2c2d69ad93c54d5f1c0f1df14433c145b191a34c5"
+  ]
+}
